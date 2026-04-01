@@ -44,7 +44,7 @@
         }
         .grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
             gap: 1.5rem;
             margin: 2rem 0;
         }
@@ -53,12 +53,15 @@
             border-radius: 1rem;
             padding: 1.5rem;
             transition: all 0.2s;
+            display: flex;
+            flex-direction: column;
         }
         .card h3 {
             font-size: 1.25rem;
             font-weight: 600;
             margin-bottom: 1rem;
             color: #0f172a;
+            text-align: center;
         }
         .badge {
             background: #e2e8f0;
@@ -69,17 +72,40 @@
             border-radius: 2rem;
             display: inline-block;
             margin-bottom: 0.75rem;
+            align-self: center;
         }
-        .price {
-            font-size: 1.75rem;
+        .price-container {
+            text-align: center;
+            margin: 0 0 1.5rem 0;
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .price-original {
+            font-size: 1.25rem;
+            color: #64748b;
+            text-decoration: line-through;
+            margin-right: 0.5rem;
+        }
+        .price-current {
+            font-size: 2rem;
             font-weight: 700;
             color: #0f172a;
-            margin: 1rem 0;
         }
-        .price small {
+        .price-current small {
             font-size: 0.875rem;
             font-weight: 400;
             color: #475569;
+        }
+        .discount-badge {
+            background: #10b981;
+            color: white;
+            font-size: 0.7rem;
+            font-weight: 600;
+            padding: 0.2rem 0.6rem;
+            border-radius: 2rem;
+            display: inline-block;
+            margin-left: 0.5rem;
+            vertical-align: middle;
         }
         .btn {
             display: inline-block;
@@ -90,7 +116,10 @@
             border-radius: 2rem;
             font-weight: 500;
             font-size: 0.875rem;
-            margin-top: 1rem;
+            margin-top: auto;
+            align-self: center;
+            text-align: center;
+            width: fit-content;
         }
         hr {
             margin: 2rem 0;
@@ -124,8 +153,12 @@
             <div class="card">
                 <div class="badge">📌 BÁSICO</div>
                 <h3>Essencial</h3>
-                <div class="price">R$ 497 <small>/mês</small></div>
-                <ul style="margin: 1rem 0 0 1.25rem; color: #334155;">
+                <div class="price-container">
+                    <span class="price-original">R$ 497</span>
+                    <span class="price-current">R$ 299 <small>/mês</small></span>
+                    <span class="discount-badge">-40% OFF</span>
+                </div>
+                <ul style="margin: 0 0 1.5rem 1.25rem; color: #334155;">
                     <li>Dados via Excel/CSV</li>
                     <li>Até 3 usuários</li>
                     <li>Gráficos (Recharts) e relatórios</li>
@@ -136,8 +169,10 @@
             <div class="card">
                 <div class="badge">🚀 PROFISSIONAL</div>
                 <h3>Profissional</h3>
-                <div class="price">R$ 1.297 <small>/mês</small></div>
-                <ul style="margin: 1rem 0 0 1.25rem; color: #334155;">
+                <div class="price-container">
+                    <span class="price-current">R$ 1.297 <small>/mês</small></span>
+                </div>
+                <ul style="margin: 0 0 1.5rem 1.25rem; color: #334155;">
                     <li>Integração via API (ERP TOTVS)</li>
                     <li>Até 10 usuários</li>
                     <li>IA Assistente (OpenAI)</li>
@@ -149,8 +184,10 @@
             <div class="card">
                 <div class="badge">🏢 ENTERPRISE</div>
                 <h3>Enterprise</h3>
-                <div class="price">R$ 3.500 <small>/mês*</small></div>
-                <ul style="margin: 1rem 0 0 1.25rem; color: #334155;">
+                <div class="price-container">
+                    <span class="price-current">R$ 3.500 <small>/mês*</small></span>
+                </div>
+                <ul style="margin: 0 0 1.5rem 1.25rem; color: #334155;">
                     <li>Usuários ilimitados</li>
                     <li>IA ilimitada + API aberta</li>
                     <li>BI dedicado (QuickSight)</li>
@@ -220,7 +257,7 @@
     </div>
     <div class="footer">
         <p>📧 contato@luminai.online &nbsp;|&nbsp; 📞 (11) 9 9999‑9999 &nbsp;|&nbsp; 🌐 https://www.luminai.online</p>
-        <p style="margin-top: 0.5rem;">*Valores sujeitos a reajuste anual. Todos os planos incluem suporte por e-mail e atualizações de segurança.</p>
+        <p style="margin-top: 0.5rem;">*Valores sujeitos a reajuste anual. Todos os planos incluem suporte por e-mail e atualizações de segurança. Promoção válida para os primeiros 3 meses.</p>
     </div>
 </div>
 </body>
