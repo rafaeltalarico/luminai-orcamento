@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuminAI | Orçamento</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: #f8fafc;
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            line-height: 1.5;
+            color: #0f172a;
+            padding: 2rem 1rem;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 1.5rem;
+            box-shadow: 0 20px 35px -12px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .header {
+            background: #0f172a;
+            color: white;
+            padding: 2rem 2rem 1.5rem 2rem;
+        }
+        .header h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+        .header p {
+            color: #94a3b8;
+            margin-top: 0.5rem;
+        }
+        .content {
+            padding: 2rem;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        .card {
+            background: #f1f5f9;
+            border-radius: 1rem;
+            padding: 1.5rem;
+            transition: all 0.2s;
+        }
+        .card h3 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: #0f172a;
+        }
+        .badge {
+            background: #e2e8f0;
+            color: #1e293b;
+            font-size: 0.75rem;
+            font-weight: 600;
+            padding: 0.25rem 0.75rem;
+            border-radius: 2rem;
+            display: inline-block;
+            margin-bottom: 0.75rem;
+        }
+        .price {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: #0f172a;
+            margin: 1rem 0;
+        }
+        .price small {
+            font-size: 0.875rem;
+            font-weight: 400;
+            color: #475569;
+        }
+        .btn {
+            display: inline-block;
+            background: #0f172a;
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border-radius: 2rem;
+            font-weight: 500;
+            font-size: 0.875rem;
+            margin-top: 1rem;
+        }
+        hr {
+            margin: 2rem 0;
+            border: 0;
+            height: 1px;
+            background: #e2e8f0;
+        }
+        .footer {
+            background: #f8fafc;
+            padding: 1.5rem 2rem;
+            border-top: 1px solid #e2e8f0;
+            font-size: 0.875rem;
+            color: #475569;
+        }
+        @media (max-width: 640px) {
+            .content {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h1>📊 LuminAI · Orçamento</h1>
+        <p>Plataforma de análise de vendas e inteligência comercial — versão construTOP</p>
+    </div>
+    <div class="content">
+
+        <div class="grid">
+            <div class="card">
+                <div class="badge">📌 BÁSICO</div>
+                <h3>Essencial</h3>
+                <div class="price">R$ 497 <small>/mês</small></div>
+                <ul style="margin: 1rem 0 0 1.25rem; color: #334155;">
+                    <li>Dados via Excel/CSV</li>
+                    <li>Até 3 usuários</li>
+                    <li>Gráficos (Recharts) e relatórios</li>
+                    <li>Painel de vendas + estoque</li>
+                </ul>
+                <a href="#" class="btn">Solicitar</a>
+            </div>
+            <div class="card">
+                <div class="badge">🚀 PROFISSIONAL</div>
+                <h3>Profissional</h3>
+                <div class="price">R$ 1.297 <small>/mês</small></div>
+                <ul style="margin: 1rem 0 0 1.25rem; color: #334155;">
+                    <li>Integração via API (ERP TOTVS)</li>
+                    <li>Até 10 usuários</li>
+                    <li>IA Assistente (OpenAI)</li>
+                    <li>Indicadores customizados (até 5)</li>
+                    <li>Suporte WhatsApp</li>
+                </ul>
+                <a href="#" class="btn">Solicitar</a>
+            </div>
+            <div class="card">
+                <div class="badge">🏢 ENTERPRISE</div>
+                <h3>Enterprise</h3>
+                <div class="price">R$ 3.500 <small>/mês*</small></div>
+                <ul style="margin: 1rem 0 0 1.25rem; color: #334155;">
+                    <li>Usuários ilimitados</li>
+                    <li>IA ilimitada + API aberta</li>
+                    <li>BI dedicado (QuickSight)</li>
+                    <li>Treinamentos presenciais</li>
+                    <li>Suporte 24/7</li>
+                </ul>
+                <a href="#" class="btn">Sob consulta</a>
+            </div>
+        </div>
+
+        <div class="grid" style="margin-top: 0;">
+            <div class="card">
+                <div class="badge">⚙️ IMPLANTAÇÃO</div>
+                <h3>Setup inicial</h3>
+                <ul style="margin: 1rem 0 0 1.25rem; color: #334155;">
+                    <li>Básico (Excel): <strong>R$ 1.500</strong></li>
+                    <li>Com ERP (API TOTVS): <strong>R$ 3.500</strong></li>
+                    <li>Indicador customizado: <strong>R$ 500/unidade</strong></li>
+                    <li>Treinamento (até 5p): <strong>R$ 800</strong></li>
+                </ul>
+            </div>
+            <div class="card">
+                <div class="badge">🔧 INFRAESTRUTURA</div>
+                <h3>Custos operacionais</h3>
+                <ul style="margin: 1rem 0 0 1.25rem; color: #334155;">
+                    <li>Hospedagem (Render): <strong>R$ 25–70/mês</strong></li>
+                    <li>Domínio + SSL: <strong>já incluso</strong></li>
+                    <li>IA (OpenAI): conforme uso</li>
+                    <li>BI QuickSight: sob demanda</li>
+                </ul>
+            </div>
+        </div>
+
+        <hr />
+
+        <h2 style="font-size: 1.5rem; margin-bottom: 1rem;">📅 Cronograma de implementação (sugestivo)</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Semana 1–2</h3>
+                <p>Diagnóstico + estrutura de dados (Excel ou primeira integração ERP).</p>
+                <p style="margin-top: 0.5rem;">🔹 Definição de indicadores-chave<br>🔹 Setup do ambiente multi-tenant</p>
+            </div>
+            <div class="card">
+                <h3>Semana 3–4</h3>
+                <p>Configuração de dashboards, treinamento e primeiros acessos.</p>
+                <p style="margin-top: 0.5rem;">🔹 Homologação com time do cliente<br>🔹 Ajustes finos nos relatórios</p>
+            </div>
+            <div class="card">
+                <h3>Acompanhamento contínuo</h3>
+                <p>Reuniões quinzenais de evolução + suporte técnico conforme plano contratado.</p>
+                <p style="margin-top: 0.5rem;">🔹 Expansão de indicadores<br>🔹 Novas integrações (se aplicável)</p>
+            </div>
+        </div>
+
+        <hr />
+
+        <div style="background: #f1f5f9; border-radius: 1rem; padding: 1.5rem; margin-top: 1rem;">
+            <h3 style="font-size: 1.25rem;">🎯 Por que LuminAI?</h3>
+            <ul style="margin: 0.75rem 0 0 1.25rem; color: #1e293b;">
+                <li>✅ Análise de cross‑sell e ruptura de estoque sob medida para o varejo</li>
+                <li>✅ Integração flexível (API, Excel ou ERP TOTVS)</li>
+                <li>✅ Modelo de precificação modular — você escolhe o que faz sentido para o negócio</li>
+                <li>✅ Suporte próximo com um time técnico dedicado (estrutura enxuta, resposta ágil)</li>
+            </ul>
+        </div>
+
+    </div>
+    <div class="footer">
+        <p>📧 contato@luminai.online &nbsp;|&nbsp; 📞 (11) 9 9999‑9999 &nbsp;|&nbsp; 🌐 https://www.luminai.online</p>
+        <p style="margin-top: 0.5rem;">*Valores sujeitos a reajuste anual. Todos os planos incluem suporte por e-mail e atualizações de segurança.</p>
+    </div>
+</div>
+</body>
+</html>
