@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuminAI | Orçamento</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: #f8fafc;
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            line-height: 1.5;
+            color: #0f172a;
+            padding: 2rem 1rem;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 1.5rem;
+            box-shadow: 0 20px 35px -12px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .header {
+            background: #0C4DA2;
+            color: white;
+            padding: 2rem 2rem 1.5rem 2rem;
+        }
+        .header h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+        .header p {
+            color: #94a3b8;
+            margin-top: 0.5rem;
+        }
+        .content {
+            padding: 2rem;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        .card {
+            background: #f1f5f9;
+            border-radius: 1rem;
+            padding: 1.5rem;
+            transition: all 0.2s;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            overflow: hidden;
+        }
+        .card h3 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: #0f172a;
+            text-align: center;
+        }
+        .badge {
+            background: #e2e8f0;
+            color: #1e293b;
+            font-size: 0.75rem;
+            font-weight: 600;
+            padding: 0.25rem 0.75rem;
+            border-radius: 2rem;
+            display: inline-block;
+            margin-bottom: 0.75rem;
+            align-self: center;
+        }
+        .price-container {
+            text-align: center;
+            margin: 0 0 1.5rem 0;
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .price-original {
+            font-size: 1.25rem;
+            color: #64748b;
+            text-decoration: line-through;
+            margin-right: 0.5rem;
+        }
+        .price-current {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #0f172a;
+        }
+        .price-current small {
+            font-size: 0.875rem;
+            font-weight: 400;
+            color: #475569;
+        }
+        .discount-badge {
+            background: #10b981;
+            color: white;
+            font-size: 0.7rem;
+            font-weight: 600;
+            padding: 0.2rem 0.6rem;
+            border-radius: 2rem;
+            display: inline-block;
+            margin-left: 0.5rem;
+            vertical-align: middle;
+        }
+        .btn {
+            display: inline-block;
+            background: #0f172a;
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border-radius: 2rem;
+            font-weight: 500;
+            font-size: 0.875rem;
+            margin-top: auto;
+            align-self: center;
+            text-align: center;
+            width: fit-content;
+        }
+        hr {
+            margin: 2rem 0;
+            border: 0;
+            height: 1px;
+            background: #e2e8f0;
+        }
+        .footer {
+            background: #f8fafc;
+            padding: 1.5rem 2rem;
+            border-top: 1px solid #e2e8f0;
+            font-size: 0.875rem;
+            color: #475569;
+        }
+        @media (max-width: 640px) {
+            .content {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header" style="text-align: center;">
+        <h1>Orçamento - Construtop</h1>
+    </div>
+    <div class="content">
+
+        <div class="grid">
+            <div class="card" style="position: relative;">
+                <div style="position: absolute; top: 1.2rem; left: -1.8rem; background: #10b981; color: white; font-size: 0.75rem; font-weight: 600; padding: 0.3rem 2.5rem; transform: rotate(-45deg); white-space: nowrap;">1º mês gratuito</div>
+            <div class="badge" style="position: absolute; top: 1rem; right: 1rem; background: #10b981; color: white; margin: 0;">-40% OFF</div>
+                <h3>Essencial</h3>
+                <div class="price-container">
+                    <span class="price-original">R$ 419</span>
+                    <span class="price-current">R$ 249 <small>/mês</small></span>
+                </div>
+                <ul style="margin: 0 0 1.5rem 1.25rem; color: #334155;">
+                    <li>Integração com o ERP ou planilha Excel</li>
+                    <li>Visualização dos principais indicadores</li>
+                    <li>Dashboards interativos</li>
+                    <li>Acesso direto para personalização</li>
+                    <li>Suporte para manutenção do modelo de dados</li>
+                </ul>
+            </div>
+            <div class="card" style="position: relative;">
+                <div style="position: absolute; top: 1.2rem; left: -1.8rem; background: #10b981; color: white; font-size: 0.75rem; font-weight: 600; padding: 0.3rem 2.5rem; transform: rotate(-45deg); white-space: nowrap;">1º mês gratuito</div>
+                <div class="badge" style="position: absolute; top: 1rem; right: 1rem; background: #10b981; color: white; margin: 0;">-20% OFF</div>
+                <h3>Profissional</h3>
+                
+                <div class="price-container">
+                    <span class="price-original">R$ 699</span>
+                    <span class="price-current">R$ 559 <small>/mês</small></span>
+                </div>
+                
+                <ul style="margin: 0 0 1.5rem 1.25rem; color: #334155;">
+                    <li>Tudo do plano Essencial</li>
+                    <li>Integração com múltiplas fontes de dados</li>
+                    <li>IA Assistente*</li>
+                    <li>Indicadores personalizados com o seu negócio**</li>
+                    <li>Suporte e manutenção dos relatórios</li>
+                </ul>
+                <p style="font-size: 0.75rem; color: #64748b; margin: 0 0 1.5rem 0;">
+                    * Limite de tokens/mês.<br>
+                    ** Suporte na elaboração de até 4 indicadores.
+                </p>
+            </div>
+            <div class="card">
+                <div style="position: absolute; top: 1.2rem; left: -1.8rem; background: #6366f1; color: white; font-size: 0.75rem; font-weight: 600; padding: 0.3rem 2.5rem; transform: rotate(-45deg); white-space: nowrap;">Mais completo</div>
+                <h3>Enterprise</h3>
+                <div class="price-container">
+                    <span class="price-current">R$ 1.299 <small>/mês</small></span>
+                </div>
+                <ul style="margin: 0 0 1.5rem 1.25rem; color: #334155;">
+                    <li>Tudo do plano Profissional</li>
+                    <li>IA ilimitada</li>
+                    <li>Treinamentos presenciais</li>
+                    <li>Indicadores personalizados sem limite</li>
+                    <li>Reuniões mensais de revisão de dados e indicadores</li>
+                    <li>Suporte contínuo e ajustes evolutivos</li>
+                </ul>
+            </div>
+        </div>
+
+        <div style="background: #f1f5f9; border-radius: 1rem; padding: 1.5rem; margin-top: 1rem;">
+            <h3 style="font-size: 1.25rem;" >Por que o LuminAI?</h3>
+            <ul style="margin: 0.75rem 0 0 1.25rem; color: #1e293b;">
+                <li>✅ Inteligência comercial simplificada</li>
+                <li>✅ Integração flexível</li>
+                <li>✅ Gestão baseada em dados</li>
+                <li>✅ Dados gerenciais e indicadores personalizados</li>
+            </ul>
+        </div>
+
+    </div>
+</div>
+</body>
+</html>
